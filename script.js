@@ -1,10 +1,10 @@
 // ========================================================
 // 1. إعدادات تتبع إعلانات قوقل المركزية واستثناء المطور
 // ========================================================
-var G_ID = 'AW-XXXXXXXXXXX';
-var C_L  = 'XXXXXXXXXXXXXXXXXX';
-var W_L  = 'XXXXXXXXXXXXXXXXXX';
-var F_L  = 'XXXXXXXXXXXXXXXXXX';
+var G_ID = 'AW-18609316651';
+var C_L  = 'px_GCOe8-cMdEKvGzqlF';
+var W_L  = 'KqEMCOq8-cMdEKvGzqlF';
+var F_L  = 'a0DOCLnK-cMdEKvGzqlF';
 var DEV_NUMS = ['0578539687', '966578539687'];
 
 window.dataLayer = window.dataLayer || [];
